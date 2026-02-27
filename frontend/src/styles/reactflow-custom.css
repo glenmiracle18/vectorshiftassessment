@@ -1,0 +1,52 @@
+/* Custom ReactFlow Handle Styles */
+
+.react-flow__handle {
+  width: 12px !important;
+  height: 12px !important;
+  border-radius: 50% !important;
+  border: 2px solid #fff !important;
+  background: #555 !important;
+  transition: all 0.2s ease !important;
+  z-index: 10 !important;
+}
+
+.react-flow__handle:hover {
+  width: 16px !important;
+  height: 16px !important;
+  background: #1976d2 !important;
+  transform: scale(1.1) !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15) !important;
+}
+
+.react-flow__handle-connecting {
+  background: #ff6b35 !important;
+  width: 16px !important;
+  height: 16px !important;
+}
+
+.react-flow__handle-valid {
+  background: #00c851 !important;
+}
+
+.react-flow__handle-invalid {
+  background: #ff4444 !important;
+}
+
+/* Source handles (output) */
+.react-flow__handle-right {
+  background: #4caf50 !important;
+}
+
+/* Target handles (input) */
+.react-flow__handle-left {
+  background: #2196f3 !important;
+}
+
+/* Top and bottom handles */
+.react-flow__handle-top {
+  background: #ff9800 !important;
+}
+
+.react-flow__handle-bottom {
+  background: #9c27b0 !important;
+}
